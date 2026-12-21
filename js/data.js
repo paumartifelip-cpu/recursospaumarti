@@ -3,6 +3,31 @@
 
 const VIDEOS_DATA = [
   {
+    id: "7-funciones-ocultas-chatgpt-2027",
+    title: "7 Nuevas Funciones Ocultas de ChatGPT para 2027 — Descarga la Guía en PDF",
+    thumbnail: "thumbnails/7 funciones ocultas chatgpt 2027.png",
+    category: "Modelos y Aplicaciones",
+    tags: ["ChatGPT", "ChatGPT Plus", "Funciones Ocultas", "Guía", "PDF", "Dots", "Espacio", "2027"],
+    description: "Guía en PDF con 7 funciones ocultas de ChatGPT Plus: dónde está cada una, cómo usarla y un prompt para copiar. Descárgala con un clic.",
+    rulesTitle: "⚡ Cómo usar la guía:",
+    rules: ["Pulsa el botón de abajo para descargar la guía en PDF (6 páginas, gratis).", "No intentes probarlo todo hoy: elige una función, prueba su prompt y pasa a la siguiente otro día.", "Algunas funciones llegan por fases. Si no te aparece una, no has hecho nada mal: vuelve a mirar dentro de unos días.", "Revisada el 21 de diciembre de 2026 · ChatGPT web, plan Plus, desde España. Los menús y la disponibilidad cambian a menudo."],
+    sections: [
+      {
+        title: "📥 Descarga la guía",
+        items: [
+          {
+            title: "Guía: 7 funciones ocultas de ChatGPT Plus",
+            badge: "PDF Gratis",
+            downloadUrl: "guias/7-funciones-ocultas-chatgpt-plus.pdf",
+            downloadName: "7 funciones ocultas de ChatGPT Plus.pdf",
+            downloadLabel: "Descargar guía PDF",
+            text: "Las 7 funciones: 01 Control de esfuerzo y de gasto · 02 Analizar vídeos y audios · 03 Cámara y pantalla mientras hablas · 04 Fotos de referencia · 05 Espacio: páginas, presentaciones y webs · 06 Dots: un asistente que sigue trabajando · 07 El correo propio de tu dot. Para cada una: dónde está, cómo usarla y un prompt para copiar. Incluye un plan de 3 días."
+          }
+        ]
+      }
+    ]
+  },
+  {
     id: "nano-banana-3-vs-chatgpt",
     title: "Nano Banana 3 vs ChatGPT: 12 Pruebas Imposibles — Prompts para Copiar y Pegar",
     thumbnail: "thumbnails/nano banana 3 vs chatgpt.png",

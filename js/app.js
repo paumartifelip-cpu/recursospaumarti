@@ -424,6 +424,26 @@ document.addEventListener('DOMContentLoaded', () => {
       actionsGroup.appendChild(linkBtn);
     }
 
+    if (item.downloadUrl) {
+      const dlBtn = document.createElement('a');
+      dlBtn.className = 'btn-link-action btn-download';
+      dlBtn.href = item.downloadUrl;
+      dlBtn.setAttribute('download', item.downloadName || '');
+      dlBtn.innerHTML = `
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        <span>${escapeHtml(item.downloadLabel || 'Descargar PDF')}</span>
+      `;
+      actionsGroup.appendChild(dlBtn);
+      header.appendChild(actionsGroup);
+      box.appendChild(header);
+
+      const info = document.createElement('div');
+      info.className = 'prompt-content';
+      info.textContent = item.text;
+      box.appendChild(info);
+      return box;
+    }
+
     const copyBtn = document.createElement('button');
     copyBtn.className = 'btn-copy';
     copyBtn.setAttribute('aria-label', `Copiar ${item.title}`);
