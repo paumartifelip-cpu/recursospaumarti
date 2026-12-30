@@ -470,6 +470,10 @@ body::before {
   margin-top: 1rem;
 }
 
+#homeView > .academia-banner-card {
+  margin-top: 3rem;
+}
+
 /* Buscador Minimalista Cuadrado con Detalle Google */
 .google-search-bar {
   position: relative;
