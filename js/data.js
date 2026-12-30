@@ -3,6 +3,31 @@
 
 const VIDEOS_DATA = [
   {
+    id: "7-funciones-ocultas-gemini-pro",
+    title: "7 Funciones Ocultas de Gemini Pro — Descarga el Archivo",
+    thumbnail: "thumbnails/7 funciones ocultas gemini pro.png",
+    category: "Modelos y Aplicaciones",
+    tags: ["Gemini Pro", "Google Gemini", "Funciones Ocultas", "Archivo", "Descarga", "Edición de Vídeo", "Motion Graphics"],
+    description: "Descarga con un clic el archivo que se usa en el vídeo «7 funciones ocultas de Gemini Pro»: un método para preparar la edición completa de un vídeo, con gancho, cortes, textos, sonido y animaciones.",
+    rulesTitle: "⚡ Cómo usar el archivo:",
+    rules: ["Pulsa el botón de abajo para descargar el archivo (.md, gratis).", "Es un archivo de texto en formato Markdown: ábrelo con cualquier editor de texto o súbelo a Gemini como archivo de instrucciones.", "Qué incluye: cómo preparar el gancho de los primeros 5 segundos, el plan de montaje (cortes, ritmo, textos y sonido), el estilo de animación con formas que rebotan y se transforman, y recetas para cada tipo de frase."],
+    sections: [
+      {
+        title: "📥 Descarga el archivo",
+        items: [
+          {
+            title: "Archivo: Edición de vídeos estilo Pau",
+            badge: "Archivo Gratis",
+            downloadUrl: "guias/edicion-de-videos-estilo-pau.md",
+            downloadName: "edicion-de-videos-estilo-pau.md",
+            downloadLabel: "Descargar archivo",
+            text: "Archivo «Edición de vídeos estilo Pau» (Markdown). Prepara la edición completa de un vídeo: qué pedir antes de empezar, gancho de los primeros 5 segundos, tabla de montaje (tiempo, frase, corte, texto, animación y sonido), reglas de textos y subtítulos, un bloque de estilo de animación listo para pegar, 6 recetas de animación (idea clave, lista, antes y después, cifra, pasos y cambio de tema) y una lista de comprobación final."
+          }
+        ]
+      }
+    ]
+  },
+  {
     id: "7-funciones-ocultas-chatgpt-2027",
     title: "7 Nuevas Funciones Ocultas de ChatGPT para 2027 — Descarga la Guía en PDF",
     thumbnail: "thumbnails/7 funciones ocultas chatgpt 2027.png",
