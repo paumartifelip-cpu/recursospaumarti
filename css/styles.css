@@ -299,6 +299,9 @@ body::before {
    HERO BANNER CON IMAGEN GRANDE EN EL INICIO
    ========================================================================== */
 .home-hero-banner {
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
   background: var(--bg-surface);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
